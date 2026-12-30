@@ -32,7 +32,6 @@
         'reports/saleorder_document.xml',
         'reports/picking_document.xml',
         'reports/delivery_document.xml',
-        'reports/delivery_document_copy.xml',
         'reports/pick_delivery_set_document.xml',
         'reports/invoice_document.xml',
     ],

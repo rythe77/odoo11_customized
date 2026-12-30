@@ -17,7 +17,9 @@
 			<t t-foreach="docs" t-as="o">
 				<t t-call="toserba23_branch.report_custom_picking_document" t-lang="o.partner_id.lang"/>
 				<t t-call="toserba23_branch.report_custom_delivery_document" t-lang="o.partner_id.lang"/>
-				<t t-call="toserba23_branch.report_custom_delivery_document2" t-lang="o.partner_id.lang"/>
+				<t t-call="toserba23_branch.report_custom_delivery_document" t-lang="o.partner_id.lang">
+					<t t-set="driver" t-value="True"/>
+				</t>
 			</t>
 		</t>
 	</template>
@@ -39,7 +41,9 @@
 				<t t-call="toserba23_branch.report_custom_picking_document" t-lang="o.partner_id.lang"/>
 				<t t-call="toserba23_branch.report_custom_delivery_document" t-lang="o.partner_id.lang"/>
 				<t t-call="toserba23_branch.report_custom_delivery_document" t-lang="o.partner_id.lang"/>
-				<t t-call="toserba23_branch.report_custom_delivery_document2" t-lang="o.partner_id.lang"/>
+				<t t-call="toserba23_branch.report_custom_delivery_document" t-lang="o.partner_id.lang">
+					<t t-set="driver" t-value="True"/>
+				</t>
 			</t>
 		</t>
 	</template>
@@ -59,7 +63,9 @@
 		<t t-call="web.html_container">
 			<t t-foreach="docs" t-as="o">
 				<t t-call="toserba23_branch.report_custom_picking_document" t-lang="o.partner_id.lang"/>
-				<t t-call="toserba23_branch.report_custom_delivery_document2" t-lang="o.partner_id.lang"/>
+				<t t-call="toserba23_branch.report_custom_delivery_document" t-lang="o.partner_id.lang">
+					<t t-set="driver" t-value="True"/>
+				</t>
 			</t>
 		</t>
 	</template>
