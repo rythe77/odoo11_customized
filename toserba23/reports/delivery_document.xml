@@ -61,7 +61,7 @@
 						<thead style="font:14px lucida-console,sans-serif;">
 							<tr>
 								<td class="col-xs-4">
-									No Order : 
+									No Order :
 									<span t-if="o.origin" t-field="o.origin"/>
 								</td>
 								<td class="col-xs-5">
@@ -77,7 +77,7 @@
 										<span t-field="o.partner_id" name="partner_header"/>
 									</t>
 									<t t-if="not o.picking_type_id.code=='internal' and o.partner_id and o.partner_id.customer" name="customer_address">
-										Nama : 
+										Nama :
 										<span t-field="o.partner_id" name="partner_header"/>
 									</t>
 								</td>
@@ -91,7 +91,7 @@
 							<tr>
 								<t t-if="o.picking_type_id.code=='incoming' and o.partner_id" name="customer_address" groups="toserba23.view_vendor">
 									<td class="col-xs-12" colspan="3">
-										Alamat Pemasok : 
+										Alamat Pemasok :
 										<t t-if="o.partner_id.street"><span t-field="o.partner_id.street"/>,</t>
 										<t t-if="o.partner_id.street2"><span t-field="o.partner_id.street2"/>,</t>
 										<t t-if="o.partner_id.city"><span t-field="o.partner_id.city"/>,</t>
@@ -112,7 +112,7 @@
 								</t>
 								<t t-if="o.picking_type_id.code=='outgoing' and o.partner_id" name="customer_address">
 									<td class="col-xs-12" colspan="3">
-										Alamat Pengiriman : 
+										Alamat Pengiriman :
 										<t t-if="o.partner_id.street"><span t-field="o.partner_id.street"/>,</t>
 										<t t-if="o.partner_id.street2"><span t-field="o.partner_id.street2"/>,</t>
 										<t t-if="o.partner_id.city"><span t-field="o.partner_id.city"/>,</t>
@@ -125,7 +125,7 @@
 							<t t-if="o.int_transporter_id">
 								<tr>
 									<td  colspan="3" class="col-xs-12">
-										Pengantaran : 
+										Pengantaran :
 										<span t-field="o.int_transporter_id.name"/>
 										(<span t-field="o.int_transporter_id.reg_number"/>);
 										<span t-field="o.int_transporter_id.responsible_id.name"/>
@@ -136,7 +136,7 @@
 							<t t-if="o.picking_type_id.code=='outgoing' and o.use_transporter and o.transporter_id">
 								<tr>
 									<td  colspan="3" class="col-xs-12">
-										Kirim ekspedisi : 
+										Kirim ekspedisi :
 										<span t-field="o.transporter_id.name"/>;
 										<t t-if="o.transporter_id.street"><span t-field="o.transporter_id.street"/>,</t>
 										<t t-if="o.transporter_id.street2"><span t-field="o.transporter_id.street2"/>,</t>
@@ -190,6 +190,9 @@
 					</p>
 					<p t-if="backorder">
 						Ada pesanan yang belum bisa dikirim, dan akan dikirim secepatnya begitu barang tersedia.
+					</p>
+					<p t-if="o.use_transporter" style="margin-top: 20px;">
+						Seluruh barang sudah diperiksa jumlah dan kondisinya saat serah terima
 					</p>
 				</div>
 			</div>
