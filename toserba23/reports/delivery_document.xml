@@ -39,17 +39,17 @@
 							<span style="font:25px lucida-console,sans-serif !important; border-bottom: 1px double #212121; position:relative; top:-5px;">
 								<t t-if="o.picking_type_id.code=='incoming'">
 									<b>
-										SURAT TERIMA BARANG
+										SURAT TERIMA BARANG<t t-if="driver"> (DRIVER)</t>
 									</b>
 								</t>
 								<t t-if="o.picking_type_id.code=='internal'">
 									<b>
-										SURAT JALAN INTERNAL
+										SURAT JALAN INTERNAL<t t-if="driver"> (DRIVER)</t>
 									</b>
 								</t>
 								<t t-if="o.picking_type_id.code=='outgoing'">
 									<b>
-										SURAT JALAN
+										SURAT JALAN<t t-if="driver"> (DRIVER)</t>
 									</b>
 								</t>
 							</span><br/>
