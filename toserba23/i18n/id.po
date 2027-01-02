@@ -4082,19 +4082,14 @@ msgid "Sembunyikan baris faktur pemasok jika faktur terhubung dengan surat jalan
 msgstr "Sembunyikan baris faktur pemasok jika faktur terhubung dengan surat jalan"
 
 #. module: toserba23
-#: model:ir.actions.report,name:toserba23.report_custom_set_document3
-msgid "Set Pengaturan 1 + Driver 1 (Sendiri)"
-msgstr "Set Pengaturan 1 + Driver 1 (Sendiri)"
-
-#. module: toserba23
 #: model:ir.actions.report,name:toserba23.report_custom_set_document
-msgid "Set Pengaturan 1 + Surat Jalan 1 + Driver 1 (Untuk Kontan)"
-msgstr "Set Pengaturan 1 + Surat Jalan 1 + Driver 1 (Untuk Kontan)"
+msgid "Pengaturan + 1 Surat Jalan (TRANSFER)"
+msgstr "Pengaturan + 1 Surat Jalan (TRANSFER)"
 
 #. module: toserba23
 #: model:ir.actions.report,name:toserba23.report_custom_set_document2
-msgid "Set Pengaturan 1 + Surat Jalan 2 + Driver 1 (Untuk Kredit)"
-msgstr "Set Pengaturan 1 + Surat Jalan 2 + Driver 1 (Untuk Kredit)"
+msgid "Pengaturan + 2 Surat Jalan (FAKTUR)"
+msgstr "Pengaturan + 2 Surat Jalan (FAKTUR)"
 
 #. module: toserba23
 #: model:res.groups,name:toserba23.lock_button_on_document

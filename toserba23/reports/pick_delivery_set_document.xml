@@ -4,10 +4,10 @@
 	<report
 		id="report_custom_set_document"
 		model="stock.picking"
-		string="Set Pengaturan 1 + Surat Jalan 1 + Driver 1 (Untuk Kontan)"
+		string="Pengaturan + 1 Surat Jalan (TRANSFER)"
 		name="toserba23.report_custom_setslip"
 		file="toserba23.set_document"
-		print_report_name="'Set Pengaturan + Surat Jalan - %s - %s' % (object.partner_id.name or '', object.name)"
+		print_report_name="'Pengaturan + 1 Surat Jalan - %s - %s' % (object.partner_id.name or '', object.name)"
 		report_type="qweb-pdf"
 		groups="stock.group_stock_user"
 	/>
@@ -17,9 +17,6 @@
 			<t t-foreach="docs" t-as="o">
 				<t t-call="toserba23.report_custom_picking_document" t-lang="o.partner_id.lang"/>
 				<t t-call="toserba23.report_custom_delivery_document" t-lang="o.partner_id.lang"/>
-				<t t-call="toserba23.report_custom_delivery_document" t-lang="o.partner_id.lang">
-					<t t-set="driver" t-value="True"/>
-				</t>
 			</t>
 		</t>
 	</template>
@@ -27,10 +24,10 @@
 	<report
 		id="report_custom_set_document2"
 		model="stock.picking"
-		string="Set Pengaturan 1 + Surat Jalan 2 + Driver 1 (Untuk Kredit)"
+		string="Pengaturan + 2 Surat Jalan (FAKTUR)"
 		name="toserba23.report_custom_setslip2"
 		file="toserba23.set_document2"
-		print_report_name="'Set Pengaturan + Surat Jalan 3x - %s - %s' % (object.partner_id.name or '', object.name)"
+		print_report_name="'Pengaturan + 2 Surat Jalan - %s - %s' % (object.partner_id.name or '', object.name)"
 		report_type="qweb-pdf"
 		groups="stock.group_stock_user"
 	/>
@@ -41,31 +38,6 @@
 				<t t-call="toserba23.report_custom_picking_document" t-lang="o.partner_id.lang"/>
 				<t t-call="toserba23.report_custom_delivery_document" t-lang="o.partner_id.lang"/>
 				<t t-call="toserba23.report_custom_delivery_document" t-lang="o.partner_id.lang"/>
-				<t t-call="toserba23.report_custom_delivery_document" t-lang="o.partner_id.lang">
-					<t t-set="driver" t-value="True"/>
-				</t>
-			</t>
-		</t>
-	</template>
-
-	<report
-		id="report_custom_set_document3"
-		model="stock.picking"
-		string="Set Pengaturan 1 + Driver 1 (Sendiri)"
-		name="toserba23.report_custom_setslip3"
-		file="toserba23.set_document3"
-		print_report_name="'Set Pengaturan + Copy - %s - %s' % (object.partner_id.name or '', object.name)"
-		report_type="qweb-pdf"
-		groups="stock.group_stock_user"
-	/>
-
-	<template id="report_custom_setslip3">
-		<t t-call="web.html_container">
-			<t t-foreach="docs" t-as="o">
-				<t t-call="toserba23.report_custom_picking_document" t-lang="o.partner_id.lang"/>
-				<t t-call="toserba23.report_custom_delivery_document" t-lang="o.partner_id.lang">
-					<t t-set="driver" t-value="True"/>
-				</t>
 			</t>
 		</t>
 	</template>
